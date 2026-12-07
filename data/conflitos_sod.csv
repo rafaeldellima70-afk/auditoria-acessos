@@ -1,0 +1,4 @@
+perfil_a,perfil_b,regra
+cadastrar_fornecedor,aprovar_pagamento,Quem cadastra fornecedor não pode aprovar pagamento a ele
+lancar_pagamento,aprovar_pagamento,Quem lança o pagamento não pode aprová-lo
+criar_pedido_compra,aprovar_pagamento,Quem cria o pedido de compra não pode aprovar o pagamento

@@ -1,0 +1,12 @@
+cargo,sistema,perfil
+analista_financeiro,ERP,consulta_financeira
+analista_financeiro,ERP,lancar_pagamento
+analista_financeiro,BI,leitor
+coordenador_financeiro,ERP,aprovar_pagamento
+coordenador_financeiro,BI,leitor
+comprador,ERP,cadastrar_fornecedor
+comprador,ERP,criar_pedido_compra
+analista_suporte,AD,helpdesk
+analista_suporte,ITSM,atendente
+analista_dados,BI,editor
+analista_dados,DW,leitura
